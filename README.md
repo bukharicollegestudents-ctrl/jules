@@ -23,6 +23,10 @@ cd jules
 
 Currently, this repository does not have any specific usage instructions. As the project develops, this section will be updated with more information.
 
+## Website
+
+A simple placeholder website has been generated in `index.html`. To view it, open the file in your web browser.
+
 ## Contributing
 
 We welcome contributions! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
